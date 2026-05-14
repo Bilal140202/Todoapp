@@ -1,68 +1,44 @@
-# Premium Notes App
+﻿<div align="center">
+  <img src="https://via.placeholder.com/1200x300/4CAF50/ffffff?text=Todoapp+-+Task+Management" alt="Todoapp Banner" width="100%" />
+  <br />
+  <h1>✅ Todoapp</h1>
+  <p><strong>A Sleek and Responsive Flutter Application for Task Management</strong></p>
 
-A beautiful, premium-grade notes application built with Flutter featuring ultra-high quality UI/UX.
+  <p>
+    <img src="https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter" alt="Flutter" />
+    <img src="https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart" alt="Dart" />
+    <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android" alt="Android" />
+    <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
+  </p>
+</div>
 
-## Features
+---
 
-- Create, edit, and delete notes
-- Rich text support
-- Color-coded notes (14 beautiful colors)
-- Pin important notes to top
-- Favorite notes for quick access
-- Archive notes
-- Search functionality
-- Smooth animations
-- Dark/Light theme support
-- Local SQLite database
-- Trash with 30-day retention
-- Beautiful Material 3 design
+## 🌟 Overview
+**Todoapp** is a beautifully crafted task management application built using Flutter. Designed for optimal performance on Android devices, it provides users with an intuitive interface to organize, track, and complete their daily tasks efficiently.
 
-## Premium Features
+## 🚀 Key Features
+- ⚡ **High Performance:** Compiled to native ARM code for smooth, fluid animations.
+- 🎨 **Beautiful UI:** Custom, modern interface built with Flutter's powerful widget system.
+- 📱 **Cross-Platform Potential:** Core logic written in Dart, ready for future iOS or Web deployment.
+- 🗃️ **Reliable State:** Robust internal architecture for consistent task tracking.
 
-- Staggered grid layout for notes
-- Swipe actions (pin, delete)
-- Category support
-- Date formatting (relative time)
-- Smooth page transitions
-- Custom color picker
-- Premium typography (Inter font)
-- Beautiful empty states
-- Haptic feedback ready
+## 🛠️ Technology Stack
+- **Framework:** Flutter
+- **Language:** Dart
+- **Target Platform:** Android
 
-## Screenshots
+## 📦 Getting Started
+`ash
+# Clone the repository
+git clone https://github.com/Bilal140202/Todoapp.git
 
-*Coming soon*
-
-## Download
-
-Get the latest APK from the [GitHub Actions artifacts](https://github.com/YOUR_USERNAME/premium-notes-app/actions).
-
-## Tech Stack
-
-- Flutter 3.x
-- Dart 3.x
-- flutter_bloc for state management
-- SQLite for local storage
-- flutter_animate for animations
-- flutter_staggered_grid_view for layout
-- Google Fonts (Inter)
-
-## Architecture
-
-This app follows clean architecture principles:
-- Feature-first organization
-- MVVM pattern
-- Repository pattern
-- BLoC state management
-- Separation of concerns
-
-## Building
-
-```bash
+# Get dependencies
 flutter pub get
-flutter build apk --release
-```
 
-## License
+# Run on a connected device or emulator
+flutter run
+`
 
-MIT License
+## 📜 License
+This project is licensed under the MIT License.

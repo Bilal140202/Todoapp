@@ -1,4 +1,4 @@
-.dart_tool/
+﻿.dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
@@ -32,3 +32,5 @@ ios/Flutter/Flutter.podspec
 *.jks
 *.keystore
 release/
+
+# NOTE: .ai_build_plan.md is INTENTIONALLY NOT IGNORED to allow in-repo AI sync.
